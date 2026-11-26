@@ -6,7 +6,7 @@
     <title>Saurav Kumar | Software Developer</title>
     
     <!-- External CSS File -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
     
     <!-- Built Tailwind CSS -->
     <link rel="stylesheet" href="dist/output.css?v=2">
@@ -28,10 +28,12 @@
 
     <!-- Header -->
     <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-2xl font-bold text-slate-900 dark:text-white">Saurav Kumar</a>
-            <div class="flex items-center space-x-4 md:space-x-8">
-                <nav class="hidden md:flex space-x-8">
+        <div class="header-inner container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#summary" class="brand-lockup" aria-label="Saurav Kumar, back to top">
+                <span class="brand-copy"><strong>Saurav Kumar</strong><small>Software Developer</small></span>
+            </a>
+            <div class="header-actions flex items-center space-x-4 md:space-x-6">
+                <nav class="header-nav hidden md:flex" aria-label="Main navigation">
                     <a href="#summary" class="nav-link text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition">About</a>
                     <a href="#skills" class="nav-link text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition">Skills</a>
                     <a href="#projects" class="nav-link text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition">Projects</a>
@@ -39,11 +41,11 @@
                     <a href="#contact" class="nav-link text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition">Contact</a>
                 </nav>
                 <!-- Theme Toggle Button -->
-                <button id="theme-toggle" class="text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition">
+                <button id="theme-toggle" type="button" aria-label="Toggle color theme" class="theme-toggle text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 transition">
                     <svg id="theme-toggle-dark-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
                     <svg id="theme-toggle-light-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm-.707 10.607a1 1 0 011.414 0l.707-.707a1 1 0 111.414 1.414l-.707.707a1 1 0 01-1.414 0zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
                 </button>
-                <button id="mobile-menu-button" class="md:hidden text-slate-800 dark:text-slate-200 focus:outline-none">
+                <button id="mobile-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="menu-toggle md:hidden text-slate-800 dark:text-slate-200 focus:outline-none">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                 </button>
             </div>
@@ -63,33 +65,35 @@
         <section id="summary" class="container mx-auto px-6 py-20 md:py-32 flex flex-col md:flex-row items-center">
             <!-- Left Column (Text) -->
             <div class="md:w-1/2 lg:w-3/5 text-center md:text-left">
-                <h1 id="hero-title" class="text-4xl md:text-6xl font-bold text-slate-900 dark:text-white mb-4">Hi, I'm Saurav Kumar</h1>
-                <p class="text-xl md:text-2xl text-cyan-600 dark:text-cyan-400 mb-8">
-                    <span id="hero-role" class="inline-block align-middle">Aspiring software developer</span>
-                    <span class="inline-block w-0.5 h-6 md:h-7 bg-cyan-500 ml-1 align-middle animate-pulse" aria-hidden="true"></span>
-                </p>
-                <p class="max-w-xl text-2xl mx-auto md:mx-0 leading-relaxed">
-                    Frontend Developer focused on building responsive, accessible UIs with React.js, Tailwind CSS, and Redux. I enjoy turning ideas into clean interfaces, integrating APIs, and exploring AI-powered product experiences.
+                <p class="hero-kicker"><span></span> Available for opportunities</p>
+                <h1 id="hero-title" class="text-4xl md:text-6xl font-bold text-slate-900 dark:text-white mb-4">Full-Stack<br><em>Developer.</em></h1>
+                <p class="hero-roleline">React <span>·</span> Node.js <span>·</span> Express <span>·</span> MongoDB</p>
+                <p class="hero-copy max-w-xl text-lg md:text-xl mx-auto md:mx-0 leading-relaxed">
+                    I build responsive web apps across the stack—from React interfaces to Node.js and Express APIs. I enjoy working with MongoDB, integrating REST APIs, and turning ideas into polished, reliable features.
                 </p>
                 <!-- Buttons -->
                 <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
                     <a href="Saurav_Kumar_SoftwareDeveloper_2026.pdf" download="Saurav_Kumar_Resume.pdf" class="bg-cyan-500 text-white font-semibold px-8 py-3 rounded-lg hover:bg-cyan-600 transition-all duration-300 transform hover:scale-105">
                         Resume
                     </a>
-                    <a href="tel:+917488882379" class="bg-transparent border-2 border-cyan-500 text-cyan-500 dark:text-cyan-400 font-semibold px-8 py-3 rounded-lg hover:bg-cyan-500 hover:text-white dark:hover:text-white transition-all duration-300 transform hover:scale-105">
-                        Hire Me
+                    <a href="#contact" class="bg-transparent border-2 border-cyan-500 text-cyan-500 dark:text-cyan-400 font-semibold px-8 py-3 rounded-lg hover:bg-cyan-500 hover:text-white dark:hover:text-white transition-all duration-300 transform hover:scale-105">
+                        Contact Me
                     </a>
+                </div>
+                <div class="hero-stats" aria-label="Portfolio highlights">
+                    <div><strong>200+</strong><span>DSA problems solved</span></div>
+                    <div><strong>2022–2026</strong><span>B.Tech · AI &amp; ML</span></div>
                 </div>
             </div>
             <!-- Right Column (Image) -->
-            <div class="mt-12 flex justify-center md:mt-0 md:w-1/2 lg:w-2/5"> <img src="IMG_20251007_002858.png" 
-       alt="Profile Picture" 
-       class="h-64 w-64 rounded-full border-4 border-cyan-500 object-cover shadow-2xl shadow-cyan-500/20 sm:h-72 sm:w-72 md:ml-10 lg:h-80 lg:w-80">
-</div>
+            <div class="profile-wrap mt-12 flex justify-center md:mt-0 md:w-1/2 lg:w-2/5">
+                <img src="IMG_20251007_002858.png" alt="Saurav Kumar" class="profile-photo">
+                <div class="profile-caption"><span class="caption-dot"></span><span>Full-Stack Developer</span></div>
+            </div>
         </section>
 
         <!-- Skills Section -->
-        <section id="skills" class="py-20 bg-slate-100 dark:bg-transparent">
+        <section id="skills" class="section-surface py-20 bg-slate-100 dark:bg-transparent">
             <div class="container mx-auto px-6">
                 <h2 class="section-title text-4xl font-bold text-center text-slate-900 dark:text-white mb-12">Technical Skills</h2>
                 <div class="mx-auto grid max-w-6xl gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -108,8 +112,8 @@
                             <h3 class="text-xl font-semibold text-slate-900 dark:text-white">Frontend</h3>
                         </div>
                         <div class="flex flex-wrap gap-3">
-                            <span class="skill-chip">HTML</span>
-                            <span class="skill-chip">CSS</span>
+                            <span class="skill-chip">HTML5</span>
+                            <span class="skill-chip">CSS3</span>
                             <span class="skill-chip">React.js</span>
                             <span class="skill-chip">Redux Toolkit</span>
                             <span class="skill-chip">Tailwind CSS</span>
@@ -120,13 +124,15 @@
                     </div>
                     <div class="card card-style rounded-lg p-6">
                         <div class="mb-5 flex items-center gap-4">
-                            <h3 class="text-xl font-semibold text-slate-900 dark:text-white">Backend & APIs</h3>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white">Backend & Data</h3>
                         </div>
                         <div class="flex flex-wrap gap-3">
                             <span class="skill-chip">Node.js</span>
                             <span class="skill-chip">Express.js</span>
+                            <span class="skill-chip">MongoDB</span>
+                            <span class="skill-chip">SQL</span>
                             <span class="skill-chip">REST APIs</span>
-                            <span class="skill-chip">MySQL</span>
+                            <span class="skill-chip">JWT Authentication</span>
                         </div>
                     </div>
                     <div class="card card-style rounded-lg p-6 md:col-span-2 lg:col-span-1">
@@ -136,10 +142,11 @@
                         <div class="flex flex-wrap gap-3">
                             <span class="skill-chip">Generative AI</span>
                             <span class="skill-chip">RAG</span>
-                            <span class="skill-chip">Vector DB</span>
-                            <span class="skill-chip">Gemini AI</span>
-                            <span class="skill-chip">Prompt Engineering</span>
-                            <span class="skill-chip">Embeddings</span>
+                            <span class="skill-chip">LangChain</span>
+                            <span class="skill-chip">Pinecone · Vector DB</span>
+                            <span class="skill-chip">Neo4j · Graph DB</span>
+                            <span class="skill-chip">LLMs</span>
+                            <span class="skill-chip">Gemini</span>
                         </div>
                     </div>
                     <div class="card card-style rounded-lg p-6 md:col-span-2">
@@ -150,6 +157,7 @@
                             <span class="skill-chip">Git</span>
                             <span class="skill-chip">GitHub</span>
                             <span class="skill-chip">VS Code</span>
+                            <span class="skill-chip">Postman</span>
                             <span class="skill-chip">Data Structures</span>
                             <span class="skill-chip">Algorithms</span>
                         </div>
@@ -170,103 +178,8 @@
                 </div>
                 <div id="project-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- Project 1 -->
-                    <div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="react">
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">E-Commerce Website</h3>
-                        <p class="text-cyan-600 dark:text-cyan-400 text-sm mb-4">React.js, Redux, JavaScript, HTML, CSS</p>
-                        <p class="text-slate-600 dark:text-slate-300 flex-grow mb-4">Built a fully responsive e-commerce application inspired by Myntra with product browsing, filtering, cart management, and state management using Redux Toolkit. Implemented reusable React components to deliver a smooth shopping experience.</p>
-                        <div class="mt-auto flex items-center space-x-4">
-                            <a href="https://github.com/sauravkumar1909/Myntra.git" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="GitHub Repository">
-                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"></path></svg>
-                            </a>
-                            <a href="https://e-commerce-beta-six-dy6x7224z8.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="Live Preview">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                            </a>
-                        </div>
-                    </div>
-                    <!-- Project 2 -->
-                    <div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="tailwind">
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Razorpay Homepage Clone</h3>
-                        <p class="text-cyan-600 dark:text-cyan-400 text-sm mb-4">HTML, CSS, Tailwind CSS</p>
-                        <p class="text-slate-600 dark:text-slate-300 flex-grow mb-4">Designed and developed a pixel-perfect clone of the Razorpay landing page using Tailwind CSS. Focused on responsive layouts, modern UI design, Flexbox, Grid, and reusable components to closely match the original website.</p>
-                        <div class="mt-auto flex items-center space-x-4">
-                            <a href="https://github.com/sauravkumar1909/Razorpay_Clone.git" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="GitHub Repository">
-                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"></path></svg>
-                            </a>
-                            <a href="https://razorpay-clone-9w1q.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="Live Preview">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                            </a>
-                        </div>
-                    </div>
-                    <!-- Project 3 -->
-<div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="react ai">
-    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">
-        AI Movie Recommendation System
-    </h3>
-
-    <p class="text-cyan-600 dark:text-cyan-400 text-sm mb-4">
-        React.js • Node.js • Express.js • Gemini AI 
-    </p>
-
-    <p class="text-slate-600 dark:text-slate-300 flex-grow mb-4">
-        Built an AI-powered movie recommendation platform that provides personalized movie suggestions using Google Gemini AI. Integrated TMDB API to fetch movie details, posters, ratings, trailers, and streaming information with a responsive modern UI.
-    </p>
-
-    <div class="mt-auto flex items-center space-x-4">
-
-        <!-- Github -->
-        <a href="#"
-           aria-disabled="true"
-           class="pointer-events-none text-slate-400 opacity-50 dark:text-slate-500 transition duration-300"
-           title="GitHub link coming soon">
-
-            <svg class="w-6 h-6" fill="currentColor"
-                viewBox="0 0 24 24">
-                <path fill-rule="evenodd"
-                    d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482
-                    0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608
-                    1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951
-                    0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65
-                    0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844
-                    c.85.004 1.705.115 2.504.337
-                    1.909-1.296 2.747-1.027 2.747-1.027.546
-                    1.379.203 2.398.1 2.651.64.7
-                    1.03 1.595 1.03 2.688
-                    0 3.848-2.338 4.695-4.566
-                    4.943.359.309.678.92.678
-                    1.855 0 1.338-.012
-                    2.419-.012 2.747
-                    0 .268.18.58.688.482A10.001
-                    10.001 0 0022 12c0-5.523-4.477-10-10-10z"
-                    clip-rule="evenodd"/>
-            </svg>
-
-        </a>
-
-        <!-- Live Demo -->
-        <a href="#"
-           aria-disabled="true"
-           class="pointer-events-none text-slate-400 opacity-50 dark:text-slate-500 transition duration-300"
-           title="Live preview coming soon">
-
-            <svg class="w-6 h-6"
-                 fill="none"
-                 stroke="currentColor"
-                 viewBox="0 0 24 24">
-
-                <path stroke-linecap="round"
-                      stroke-linejoin="round"
-                      stroke-width="2"
-                      d="M10 6H6a2 2 0 00-2 2v10a2
-                      2 0 002 2h10a2 2 0 002-2v-4M14
-                      4h6m0 0v6m0-6L10 14"/>
-            </svg>
-
-        </a>
-
-    </div>
-</div>
-            <!-- Project 4 -->
 <div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="react tailwind">
+                        <div class="project-preview"><iframe src="https://swiggy-lilac.vercel.app/" title="Swiggy Clone homepage preview" loading="lazy" sandbox="allow-scripts allow-same-origin" tabindex="-1" aria-hidden="true"></iframe></div>
 
     <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">
         Swiggy Clone
@@ -294,10 +207,10 @@
     <div class="mt-auto flex items-center space-x-4">
 
         <!-- GitHub -->
-        <a href="#"
-            aria-disabled="true"
-            class="pointer-events-none text-slate-400 opacity-50 dark:text-slate-500 transition duration-300"
-            title="GitHub link coming soon">
+        <a href="https://github.com/sauravkumar1909/Swiggy"
+            target="_blank" rel="noopener noreferrer"
+            class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300"
+            aria-label="Swiggy Clone source code">
 
             <svg class="w-6 h-6" fill="currentColor"
                 viewBox="0 0 24 24">
@@ -322,10 +235,10 @@
         </a>
 
         <!-- Live Demo -->
-        <a href="#"
-            aria-disabled="true"
-            class="pointer-events-none text-slate-400 opacity-50 dark:text-slate-500 transition duration-300"
-            title="Live preview coming soon">
+        <a href="https://swiggy-lilac.vercel.app/"
+            target="_blank" rel="noopener noreferrer"
+            class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300"
+            aria-label="Swiggy Clone live demo">
 
             <svg class="w-6 h-6"
                 fill="none"
@@ -342,33 +255,140 @@
 
     </div>
 </div>
-                </div>
+<!-- Project 2 -->
+<div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="react ai">
+    <div class="project-preview"><iframe src="https://ai-movie-recommedation-system-h8xk.onrender.com/" title="AI Movie Recommendation System homepage preview" loading="lazy" sandbox="allow-scripts allow-same-origin" tabindex="-1" aria-hidden="true"></iframe></div>
+    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">
+        AI Movie Recommendation System
+    </h3>
+
+    <p class="text-cyan-600 dark:text-cyan-400 text-sm mb-4">
+        React.js · Node.js · LangChain.js · Pinecone · Neo4j · Gemini
+    </p>
+
+    <p class="text-slate-600 dark:text-slate-300 flex-grow mb-4">
+        Built a GraphRAG movie recommender that combines Pinecone semantic search with Neo4j knowledge-graph relationships, then uses Gemini through LangChain.js to generate context-aware suggestions.
+    </p>
+
+    <div class="mt-auto flex items-center space-x-4">
+
+        <!-- Github -->
+        <a href="https://github.com/sauravkumar1909/AI-Movie-Recommedation-System"
+           target="_blank" rel="noopener noreferrer"
+           class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300"
+           aria-label="AI Movie Recommendation System source code">
+
+            <svg class="w-6 h-6" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path fill-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482
+                    0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608
+                    1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951
+                    0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65
+                    0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844
+                    c.85.004 1.705.115 2.504.337
+                    1.909-1.296 2.747-1.027 2.747-1.027.546
+                    1.379.203 2.398.1 2.651.64.7
+                    1.03 1.595 1.03 2.688
+                    0 3.848-2.338 4.695-4.566
+                    4.943.359.309.678.92.678
+                    1.855 0 1.338-.012
+                    2.419-.012 2.747
+                    0 .268.18.58.688.482A10.001
+                    10.001 0 0022 12c0-5.523-4.477-10-10-10z"
+                    clip-rule="evenodd"/>
+            </svg>
+
+        </a>
+
+        <!-- Live Demo -->
+        <a href="https://ai-movie-recommedation-system-h8xk.onrender.com/"
+           target="_blank" rel="noopener noreferrer"
+           class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300"
+           aria-label="AI Movie Recommendation System live demo">
+
+            <svg class="w-6 h-6"
+                 fill="none"
+                 stroke="currentColor"
+                 viewBox="0 0 24 24">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 6H6a2 2 0 00-2 2v10a2
+                      2 0 002 2h10a2 2 0 002-2v-4M14
+                      4h6m0 0v6m0-6L10 14"/>
+            </svg>
+
+        </a>
+
+    </div>
+</div>
+            <!-- Project 3 -->
+                    <div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="react">
+                        <div class="project-preview"><iframe src="https://e-commerce-beta-six-dy6x7224z8.vercel.app/" title="E-Commerce Website homepage preview" loading="lazy" sandbox="allow-scripts allow-same-origin" tabindex="-1" aria-hidden="true"></iframe></div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">E-Commerce Website</h3>
+                        <p class="text-cyan-600 dark:text-cyan-400 text-sm mb-4">React.js, Redux, JavaScript, HTML, CSS</p>
+                        <p class="text-slate-600 dark:text-slate-300 flex-grow mb-4">Built a fully responsive e-commerce application inspired by Myntra with product browsing, filtering, cart management, and state management using Redux Toolkit. Implemented reusable React components to deliver a smooth shopping experience.</p>
+                        <div class="mt-auto flex items-center space-x-4">
+                            <a href="https://github.com/sauravkumar1909/Myntra.git" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="GitHub Repository">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"></path></svg>
+                            </a>
+                            <a href="https://e-commerce-beta-six-dy6x7224z8.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="Live Preview">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="card project-card card-style rounded-lg p-6 flex flex-col" data-category="tailwind">
+                        <div class="project-preview"><iframe src="https://razorpay-clone-9w1q.vercel.app/" title="Razorpay Homepage Clone preview" loading="lazy" sandbox="allow-scripts allow-same-origin" tabindex="-1" aria-hidden="true"></iframe></div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Razorpay Homepage Clone</h3>
+                        <p class="text-cyan-600 dark:text-cyan-400 text-sm mb-4">HTML, CSS, Tailwind CSS</p>
+                        <p class="text-slate-600 dark:text-slate-300 flex-grow mb-4">Designed and developed a pixel-perfect clone of the Razorpay landing page using Tailwind CSS. Focused on responsive layouts, modern UI design, Flexbox, Grid, and reusable components to closely match the original website.</p>
+                        <div class="mt-auto flex items-center space-x-4">
+                            <a href="https://github.com/sauravkumar1909/Razorpay_Clone.git" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="GitHub Repository">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"></path></svg>
+                            </a>
+                            <a href="https://razorpay-clone-9w1q.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition duration-300" title="Live Preview">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                                    </div>
             </div>
         </section>
 
         <!-- Education Section -->
-        <section id="education" class="py-20 bg-slate-100 dark:bg-transparent">
+        <section id="education" class="section-surface py-20 bg-slate-100 dark:bg-transparent">
             <div class="container mx-auto px-6">
                 <h2 class="section-title text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">Education</h2>
-                <div class="max-w-3xl mx-auto">
-                    <div class="card relative border-l-2 border-cyan-500 pl-8 pb-8">
-                        <div class="absolute -left-3 top-0 w-5 h-5 bg-cyan-500 rounded-full"></div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">B.TECH In CSE(AI & ML)</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-1">Raj Kumar Goel Institute Of Technology, Ghaziabad</p>
-                        <p class="text-cyan-600 dark:text-cyan-400 text-sm">Nov 2022 - May 2026</p>
-                    </div>
-                    <div class="card relative border-l-2 border-cyan-500 pl-8 pb-8">
-                         <div class="absolute -left-3 top-0 w-5 h-5 bg-cyan-500 rounded-full"></div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Senior Secondary (CBSE)</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-1">Teresa International Academy, Patna</p>
-                        <p class="text-cyan-600 dark:text-cyan-400 text-sm">May 2019 - May 2021</p>
-                    </div>
-                    <div class="card relative border-l-2 border-cyan-500 pl-8">
-                         <div class="absolute -left-3 top-0 w-5 h-5 bg-cyan-500 rounded-full"></div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Higher Secondary (CBSE)</h3>
-                        <p class="text-slate-600 dark:text-slate-400 mb-1">St. Karen's Secondary School, Patna</p>
-                        <p class="text-cyan-600 dark:text-cyan-400 text-sm">April 2014 - March 2019</p>
-                    </div>
+                <div class="education-grid max-w-5xl mx-auto">
+                    <article class="card card-style education-card education-card-featured">
+                        <div class="education-mark">01</div>
+                        <div class="education-content">
+                            <h3>B.Tech in Computer Science Engineering</h3>
+                            <p class="education-specialty">Artificial Intelligence &amp; Machine Learning</p>
+                            <p>Raj Kumar Goel Institute of Technology <span>&middot;</span> Ghaziabad, Uttar Pradesh</p>
+                        </div>
+                    </article>
+                    <article class="card card-style education-card">
+                        <div class="education-mark">02</div>
+                        <div class="education-content">
+                            <div class="education-topline"><span>2019 &ndash; 2021</span></div>
+                            <h3>Senior Secondary</h3>
+                            <p class="education-specialty">CBSE</p>
+                            <p>Teresa International Academy <span>&middot;</span> Patna, Bihar</p>
+                        </div>
+                    </article>
+                    <article class="card card-style education-card">
+                        <div class="education-mark">03</div>
+                        <div class="education-content">
+                            <div class="education-topline"><span>2014 &ndash; 2019</span></div>
+                            <h3>Secondary School</h3>
+                            <p class="education-specialty">CBSE</p>
+                            <p>St. Karen's Secondary School <span>&middot;</span> Patna, Bihar</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -393,7 +413,7 @@
     </main>
 
     <!-- Footer -->
-    <footer id="contact" class="py-20 bg-slate-100 dark:bg-transparent">
+    <footer id="contact" class="section-surface py-20 bg-slate-100 dark:bg-transparent">
         <div class="container mx-auto px-6">
             <h2 class="section-title text-3xl font-bold text-center text-slate-900 dark:text-white mb-12">Contact Me</h2>
             <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
@@ -409,11 +429,6 @@
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
                         </button>
                     </div>
-                    <div class="flex justify-center md:justify-start items-center space-x-3 mb-6">
-                             <svg class="w-5 h-5 text-cyan-600 dark:text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-                            <a href="tel:+917488882379" class="text-slate-600 dark:text-slate-300 hover:underline">+91 74888 82379</a>
-                        </div>
-
                     <div class="flex justify-center md:justify-start space-x-6">
                         <a href="https://github.com/sauravkumar1909" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition"><svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd" /></svg></a>
                         <a href="https://www.linkedin.com/in/saurav-kumar-51b132332" target="_blank" rel="noopener noreferrer" class="text-slate-500 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition"><svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>

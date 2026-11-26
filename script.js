@@ -31,9 +31,18 @@ document.addEventListener('DOMContentLoaded', function() {
     // --- Mobile Menu Toggle ---
     const mobileMenuButton = document.getElementById('mobile-menu-button');
     const mobileMenu = document.getElementById('mobile-menu');
-    mobileMenuButton.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenuButton.addEventListener('click', () => {
+        const isOpening = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        mobileMenuButton.setAttribute('aria-expanded', String(isOpening));
+        mobileMenuButton.setAttribute('aria-label', isOpening ? 'Close navigation menu' : 'Open navigation menu');
+    });
     mobileMenu.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', 'false');
+            mobileMenuButton.setAttribute('aria-label', 'Open navigation menu');
+        });
     });
 
     // --- Header, Scroll Progress, and Back-to-top ---
@@ -152,56 +161,10 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // --- Hero: floating title + typewriter roles ---
-    const heroTitle = document.getElementById('hero-title');
-    if (heroTitle) {
-        gsap.to(heroTitle, { y: -6, duration: 1.5, ease: 'sine.inOut', yoyo: true, repeat: -1 });
-    }
-    const roleEl = document.getElementById('hero-role');
-    if (roleEl) {
-        const roles = ['Aspiring software developer', 'Frontend developer'];
-        let idx = 0;
-        let typing = false;
-
-        function typeText(text, cb) {
-            typing = true;
-            roleEl.textContent = '';
-            const chars = Array.from(text);
-            let i = 0;
-            const tick = () => {
-                if (i < chars.length) {
-                    roleEl.textContent += chars[i++];
-                    setTimeout(tick, 40);
-                } else {
-                    typing = false; cb && setTimeout(cb, 1000);
-                }
-            };
-            tick();
-        }
-
-        function eraseText(cb) {
-            typing = true;
-            const tick = () => {
-                const current = roleEl.textContent;
-                if (current.length > 0) {
-                    roleEl.textContent = current.slice(0, -1);
-                    setTimeout(tick, 25);
-                } else { typing = false; cb && cb(); }
-            };
-            tick();
-        }
-
-        function loop() {
-            const next = roles[idx % roles.length];
-            typeText(next, () => eraseText(() => { idx++; loop(); }));
-        }
-
-        // start with current text then loop
-        eraseText(() => loop());
-    }
-
     // --- Interactive Background: Gooey Gradient Blobs ---
     const canvas = document.getElementById('bg-canvas');
+    // The site now uses a calm static background; avoid running the old canvas animation.
+    if (!canvas || window.getComputedStyle(canvas).display === 'none') return;
     const ctx = canvas.getContext('2d');
     let dpr = Math.max(1, window.devicePixelRatio || 1);
 
